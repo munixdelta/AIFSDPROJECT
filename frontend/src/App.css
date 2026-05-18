@@ -1,0 +1,7 @@
+/* Reset App styles. All styling is managed within index.css design tokens. */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
